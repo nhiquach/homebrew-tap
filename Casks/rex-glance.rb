@@ -1,6 +1,6 @@
 cask "rex-glance" do
-  version "0.2.0-beta.1"
-  sha256 "44eb43ff454c967ce5ab700e5adcf8760e6af2f70fdacc96ed4cd6cb46d30eff"
+  version "0.3.0-beta.1"
+  sha256 "729e97c5c625c2c89f405446fe4112f5485942f25160b4d705117787b371cfd8"
 
   url "https://github.com/nhiquach/rex-glance/releases/download/v#{version}/RexGlance-#{version}-macos-arm64.zip"
   name "Rex Glance"
