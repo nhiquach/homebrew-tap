@@ -1,6 +1,6 @@
 cask "rex-glance" do
-  version "0.3.0-beta.2"
-  sha256 "1acfddc09275b10c86b80c1aeb53f559e9ae93f53d5c47c2129f685cbc5fdd7a"
+  version "0.4.0-beta.1"
+  sha256 "9f6e6d3cb86c9192d79ef8d51ab59404856b3fca2a6759eedce956da23b6c320"
 
   url "https://github.com/nhiquach/rex-glance/releases/download/v#{version}/RexGlance-#{version}-macos-arm64.zip"
   name "Rex Glance"
@@ -19,6 +19,7 @@ cask "rex-glance" do
   binary "#{appdir}/Rex Glance.app/Contents/MacOS/glance"
 
   zap trash: [
+    "~/Library/Application Support/RexGlance",
     "~/Library/Caches/RexGlance",
     "~/Library/Preferences/io.github.nhiquach.rex-glance.plist",
   ]
